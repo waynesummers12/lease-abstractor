@@ -1,4 +1,11 @@
 import Link from 'next/link';
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Lease Document Security and Data Protection",
+  description: "Learn how SaveOnLease handles uploaded commercial lease documents and protects access to account records and reports.",
+  alternates: { canonical: "https://www.saveonlease.com/marketing/security" },
+};
 
 export default function SecurityPage() {
   return (

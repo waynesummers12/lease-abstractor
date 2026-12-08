@@ -1,4 +1,11 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Free Lease Portfolio Dashboard | Track Dates and Next Steps",
+  description: "Keep commercial lease records, saved renewal dates, and assigned next steps in one free dashboard. See what needs attention across your portfolio.",
+  alternates: { canonical: "https://www.saveonlease.com/marketing/lease-portfolio-software" },
+};
 
 export default function LeasePortfolioSoftwarePage() {
   return (

@@ -1,4 +1,11 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Retail Lease Reconciliation | CAM and NNN Review Questions",
+  description: "Compare your retail lease with the annual CAM or NNN statement. See which expense, allocation, payment-credit, and notice questions to verify.",
+  alternates: { canonical: "https://www.saveonlease.com/marketing/retail-lease-reconciliation-help" },
+};
 
 export default function RetailLeaseReconciliationHelpPage() {
   return (
